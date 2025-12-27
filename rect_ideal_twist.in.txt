@@ -1,0 +1,20 @@
+5          % Rotor radius R (m)
+2          % Number of blades Nb
+40         % Number of blade segments Nseg
+1          % Planform type, 1 = linear (rectangular)
+0.7854     % Root chord (m)
+0.7854     % Tip chord (m)
+2          % Twist type, 1 = linear, 2 = ideal twist
+-10        % Tip twist (deg) relative to root (ignored for ideal twist normalization)
+0          % Cd0
+0          % Cd1
+0          % Cd2
+0.1097     % Cla (Cl per degree)
+0          % Prandtl tip loss option (0 = OFF)
+2          % Analysis type, 1 = theta_0 given, 2 = CT given
+10         % theta_0_start (not used for ideal twist)
+2          % theta_0_step (not used)
+10         % theta_0_end (not used)
+0.008      % CT_start  (desired CT = 0.008)
+0.0        % CT_step   (unused since start = end)
+0.008      % CT_end

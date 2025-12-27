@@ -1,0 +1,20 @@
+5    % Rotor radius
+2    % Number of blades
+40   % Number of segments
+1    % Planform type, 1 - linear, 2 - optimum (not implemented)
+0.7854    % Root chord
+0.7854    % Tip chord
+1    % Twist type, 1 - linear, 2 - ideal
+-10    % Tip twist (deg) relative to root
+0    % Airfoil Cd0
+0    % Airfoil Cd1
+0    % Airfoil Cd2
+0.1097 % Airfoil Cla
+0    % Prandtl tip loss, 0 - Off, 1 - On
+1    % Analysis type, 1 - theta_0 given, 2 - CT given
+10    % theta_0_start in deg
+2    % theta_0_step in deg
+10    % theta_0_end in deg
+0.008 % CT_start
+0.0002 % CT_step
+0.008 % CT_end

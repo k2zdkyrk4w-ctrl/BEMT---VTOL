@@ -1,0 +1,30 @@
+% Once you complete your read_inputs.m, and you use it to read the 
+% input file 'rect.in' given as a sample, you can run it in the 
+% Matlab workspace. My code gives the following output.
+
+>> ROTOR = read_inputs('rect.in')
+
+ROTOR = 
+
+  struct with fields:
+
+                  R: 5
+                 Nb: 2
+               Nseg: 40
+          plan_type: 1
+                 cr: 0.7854
+                 ct: 0.7854
+         twist_type: 1
+          tip_twist: -10
+                Cd0: 0
+                Cd1: 0
+                Cd2: 0
+                Cla: 0.1097
+    tip_loss_option: 0
+          anal_type: 1
+      theta_0_start: 10
+       theta_0_step: 2
+        theta_0_end: 10
+       CT_req_start: 0.008
+        CT_req_step: 2.0000e-04
+         CT_req_end: 0.008
